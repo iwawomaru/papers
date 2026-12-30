@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>LLM-Based Evaluation of Utterances with Implicature Understanding: A Preliminary Study | OSAWA lab.</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Ayu Iida, Kohei Okuoka, Takashi Omori, Ryoichi Nakashima, Masahiko Osawa. HAI ’25, November 10–13, 2025.">
+<link rel="canonical" href="https://papers.osawa-lab.com/haiconf2025-iida/">
+<meta name="citation_title" content="LLM-Based Evaluation of Utterances with Implicature Understanding: A Preliminary Study">
+<meta name="citation_author" content="Ayu Iida">
+<meta name="citation_author" content="Kohei Okuoka">
+<meta name="citation_author" content="Takashi Omori">
+<meta name="citation_author" content="Ryoichi Nakashima">
+<meta name="citation_author" content="Masahiko Osawa">
+<meta name="citation_publication_date" content="2025">
+<meta name="citation_conference_title" content="Proceedings of the 13th International Conference on Human-Agent Interaction">
+<meta name="citation_language" content="en">
+<meta name="citation_doi" content="10.1145/3765766.3765841">
+<meta name="citation_abstract_html_url" content="https://papers.osawa-lab.com/haiconf2025-iida/">
+<meta name="citation_pdf_url" content="https://papers.osawa-lab.com/haiconf2025-iida/haiconf2025-iida.pdf">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f5f7,#10131c);--card:light-dark(#fff,#191e2b);--ink:light-dark(#1b2030,#e9ecf4);--sub:light-dark(#545c70,#a9b1c6);--blue:light-dark(#0020a0,#9db4ff);--line:light-dark(#dde2ea,#2c3446)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;overflow-wrap:anywhere}
+a{color:var(--blue)}
+header,main,footer,.note{max-width:820px;margin:auto;padding-inline:20px}
+header{padding-block:22px}header a{font-weight:700;font-size:20px;text-decoration:none}
+main{background:var(--card);border-radius:28px;padding:36px clamp(20px,6vw,56px) 44px}
+h1{font-size:clamp(25px,5.6vw,34px);line-height:1.4;margin:0 0 10px;text-wrap:balance}h1 span{display:inline-block}
+.en{color:var(--sub);line-height:1.55;margin:0 0 20px}
+.au{font-weight:600;margin:0}.ve{color:var(--sub);margin:0 0 24px}
+.pdf{display:inline-block;background:light-dark(#0020a0,#9db4ff);color:light-dark(#fff,#10131c);font-weight:700;text-decoration:none;padding:10px 24px;border-radius:999px}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+h2{font-size:20px;margin:40px 0 10px;padding-top:28px;border-top:1px solid var(--line)}
+.ab{margin:0}.au span{white-space:nowrap}ol{padding-left:2.2em;margin:0}li{margin-bottom:8px;line-height:1.65;font-size:15px}
+footer{color:var(--sub);font-size:14px;padding-block:24px 40px}
+.note{padding-block:12px;font-size:14px;font-weight:600;color:var(--blue)}
+.ab+.ab{margin-top:10px}.rf{list-style:none;padding:0;margin:0}
+</style>
+</head>
+<body>
+<header><a href="https://osawa-lab.com/">OSAWA lab.</a></header>
+<main>
+<h1>LLM-Based Evaluation of Utterances with Implicature Understanding: A Preliminary Study</h1>
+<p class="au"><span>Ayu Iida</span>, <span>Kohei Okuoka</span>, <span>Takashi Omori</span>, <span>Ryoichi Nakashima</span>, <span>Masahiko Osawa</span></p>
+<p class="ve">HAI ’25, November 10–13, 2025</p>
+<a class="pdf" href="haiconf2025-iida.pdf">Open the PDF</a>
+<h2>Abstract</h2>
+<p class="ab" lang="en">Although Large Language Models (LLMs) have recently shown remarkable performance in many language comprehension tasks, they struggle to perform adequately in communicative contexts involving implicature. In our previous study, we proposed LLM-based agents by integrating LLMs with cognitive models. In three dialogue scenarios, these agents generated appropriate utterances as if inferring the speaker’s intentions (i.e., implicature). Further investigation of the agents’ performances requires an examination of their utterances in a large number of scenarios. In addition, it is also important to consistently evaluate the agents’ utterances. Thus, this study proposes a method in which LLMs evaluate agents’ generated utterances in the same way as human evaluators. Using our pilot prompt, we demonstrated that the evaluations of LLMs and human evaluators were similar.</p>
+<h2>References</h2>
+<ol>
+<li>Rishi Bommasani, Drew A. Hudson, Ehsan Adeli, Russ Altman, Simran Arora, Sydney von Arx, Michael S. Bernstein, Jeannette Bohg, Antoine Bosselut, Emma Brunskill, Erik Brynjolfsson, Shyamal Buch, Dallas Card, Rodrigo Castellon, Niladri Chatterji, Annie Chen, Kathleen Creel, Jared Quincy Davis, Dora Demszky, Chris Donahue, Moussa Doumbouya, Esin Durmus, Stefano Ermon, John Etchemendy, Kawin Ethayarajh, Li Fei-Fei, Chelsea Finn, Trevor Gale, Lauren Gillespie, Karan Goel, Noah Goodman, Shelby Grossman, Neel Guha, Tatsunori Hashimoto, Peter Henderson, John Hewitt, Daniel E. Ho, Jenny Hong, Kyle Hsu, Jing Huang, Thomas Icard, Saahil Jain, Dan Jurafsky, Pratyusha Kalluri, Siddharth Karamcheti, Geoff Keeling, Fereshte Khani, Omar Khattab, Pang Wei Koh, Mark Krass, Ranjay Krishna, Rohith Kuditipudi, Ananya Kumar, Faisal Ladhak, Mina Lee, Tony Lee, Jure Leskovec, Isabelle Levent, Xiang Lisa Li, Xuechen Li, Tengyu Ma, Ali Malik, Christopher D. Manning, Suvir Mirchandani, Eric Mitchell, Zanele Munyikwa, Suraj Nair, Avanika Narayan, Deepak Narayanan, Ben Newman, Allen Nie, Juan Carlos Niebles, Hamed Nilforoshan, Julian Nyarko, Giray Ogut, Laurel Orr, Isabel Papadimitriou, Joon Sung Park, Chris Piech, Eva Portelance, Christopher Potts, Aditi Raghunathan, Rob Reich, Hongyu Ren, Frieda Rong, Yusuf Roohani, Camilo Ruiz, Jack Ryan, Christopher Ré, Dorsa Sadigh, Shiori Sagawa, Keshav Santhanam, Andy Shih, Krishnan Srinivasan, Alex Tamkin, Rohan Taori, Armin W. Thomas, Florian Tramèr, Rose E. Wang, William Wang, Bohan Wu, Jiajun Wu, Yuhuai Wu, Sang Michael Xie, Michihiro Yasunaga, Jiaxuan You, Matei Zaharia, Michael Zhang, Tianyi Zhang, Xikun Zhang, Yuhui Zhang, Lucia Zheng, Kaitlyn Zhou, and Percy Liang. 2022. On the Opportunities and Risks of Foundation Models. arXiv:2108.07258 [cs.LG]</li>
+<li>Tom Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared D Kaplan, Prafulla Dhariwal, Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell, Sandhini Agarwal, Ariel Herbert-Voss, Gretchen Krueger, Tom Henighan, Rewon Child, Aditya Ramesh, Daniel Ziegler, Jeffrey Wu, Clemens Winter, Chris Hesse, Mark Chen, Eric Sigler, Mateusz Litwin, Scott Gray, Benjamin Chess, Jack Clark, Christopher Berner, Sam McCandlish, Alec Radford, Ilya Sutskever, and Dario Amodei. 2020. Language Models are Few-Shot Learners. In Advances in Neural Information Processing Systems, Vol. 33. Curran Associates, Inc., 1877–1901.</li>
+<li>Jennifer Hu, Sammy Floyd, Olessia Jouravlev, Evelina Fedorenko, and Edward Gibson. 2023. A fine-grained comparison of pragmatic language understanding in humans and language models. In Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics. Association for Computational Linguistics, Toronto, Canada, 4194–4213.</li>
+<li>Ayu Iida, Kohei Okuoka, Satoko Fukuda, Takashi Omori, Ryoichi Nakashima, and Masahiko Osawa. 2024. Integrating Large Language Model and Mental Model of Others: Studies on Dialogue Communication Based on Implicature. In Proceedings of the 12th International Conference on Human-Agent Interaction. 260–269.</li>
+<li>Kyle Mahowald, Anna A. Ivanova, Idan A. Blank, Nancy Kanwisher, Joshua B. Tenenbaum, and Evelina Fedorenko. 2023. Dissociating language and thought in large language models: a cognitive perspective. arXiv:2301.06627 [cs.CL]</li>
+<li>OpenAI. 2023. GPT-4 Technical Report. arXiv:2303.08774 [cs.CL]</li>
+<li>Heinrich Peters and Sandra Matz. 2023. Large Language Models Can Infer Psychological Dispositions of Social Media Users. arXiv:2309.08631 [cs.CL]</li>
+<li>Anand S Rao and Michael P Georgeff. 1997. Modeling rational agents within a BDI-architecture. In Readings in agents, Michael N. Huhns and Munindar P. Singh (Eds.). Morgan Kaufmann, San Francisco, CA, USA, 317–328.</li>
+<li>Laura Ruis, Akbir Khan, Stella Biderman, Sara Hooker, Tim Rocktäschel, and Edward Grefenstette. 2023. The Goldilocks of Pragmatic Understanding: Fine-Tuning Strategy Matters for Implicature Resolution by LLMs. In Advances in Neural Information Processing Systems, Vol. 36. Curran Associates, Inc., 20827–20905.</li>
+<li>Laura Ruis, Akbir Khan, Stella Biderman, Sara Hooker, Tim Rocktäschel, and Edward Grefenstette. 2022. Large language models are not zero-shot communicators. arXiv:2210.14986 [cs.CL]</li>
+</ol>
+<h2>Copyright</h2>
+<p class="ab" lang="en">© Owner/Author 2025. This is the author’s version of the work. It is posted here for your personal use. Not for redistribution. The definitive Version of Record was published in Proceedings of the 13th International Conference on Human-Agent Interaction (HAI ’25), <a href="https://doi.org/10.1145/3765766.3765841">https://doi.org/10.1145/3765766.3765841</a>.</p>
+</main>
+<footer><a href="../">Papers with PDFs</a><br>© 日本大学 文理学部 情報科学科 大澤研究室</footer>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>典型他者モデルを組み込んだ対話アーキテクチャの構築: 人狼ゲームを用いた検証 | 大澤研究室</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="墨 泰我、飯田 愛結、奥岡 耕平、大澤 正彦。人工知能学会全国大会（第40回）, 4H1-OS-4a-06, 2026年6月8日〜12日。">
+<link rel="canonical" href="https://papers.osawa-lab.com/jsai2026-4h1-os-4a-06/">
+<meta name="citation_title" content="典型他者モデルを組み込んだ対話アーキテクチャの構築: 人狼ゲームを用いた検証">
+<meta name="citation_author" content="墨 泰我">
+<meta name="citation_author" content="飯田 愛結">
+<meta name="citation_author" content="奥岡 耕平">
+<meta name="citation_author" content="大澤 正彦">
+<meta name="citation_publication_date" content="2026">
+<meta name="citation_conference_title" content="人工知能学会全国大会論文集 第40回（2026）">
+<meta name="citation_language" content="ja">
+<meta name="citation_doi" content="10.11517/pjsai.JSAI2026.0_4H1OS4a06">
+<meta name="citation_abstract_html_url" content="https://papers.osawa-lab.com/jsai2026-4h1-os-4a-06/">
+<meta name="citation_pdf_url" content="https://papers.osawa-lab.com/jsai2026-4h1-os-4a-06/jsai2026-4h1-os-4a-06.pdf">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f5f7,#10131c);--card:light-dark(#fff,#191e2b);--ink:light-dark(#1b2030,#e9ecf4);--sub:light-dark(#545c70,#a9b1c6);--blue:light-dark(#0020a0,#9db4ff);--line:light-dark(#dde2ea,#2c3446)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;overflow-wrap:anywhere}
+a{color:var(--blue)}
+header,main,footer,.note{max-width:820px;margin:auto;padding-inline:20px}
+header{padding-block:22px}header a{font-weight:700;font-size:20px;text-decoration:none}
+main{background:var(--card);border-radius:28px;padding:36px clamp(20px,6vw,56px) 44px}
+h1{font-size:clamp(25px,5.6vw,34px);line-height:1.4;margin:0 0 10px;text-wrap:balance}h1 span{display:inline-block}
+.en{color:var(--sub);line-height:1.55;margin:0 0 20px}
+.au{font-weight:600;margin:0}.ve{color:var(--sub);margin:0 0 24px}
+.pdf{display:inline-block;background:light-dark(#0020a0,#9db4ff);color:light-dark(#fff,#10131c);font-weight:700;text-decoration:none;padding:10px 24px;border-radius:999px}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+h2{font-size:20px;margin:40px 0 10px;padding-top:28px;border-top:1px solid var(--line)}
+.ab{margin:0}.au span{white-space:nowrap}ol{padding-left:2.2em;margin:0}li{margin-bottom:8px;line-height:1.65;font-size:15px}
+footer{color:var(--sub);font-size:14px;padding-block:24px 40px}
+.note{padding-block:12px;font-size:14px;font-weight:600;color:var(--blue)}
+.ab+.ab{margin-top:10px}.rf{list-style:none;padding:0;margin:0}
+</style>
+</head>
+<body>
+<header><a href="https://osawa-lab.com/">OSAWA lab.</a></header>
+<main>
+<h1><span>典型他者モデルを組み込んだ</span> <span>対話アーキテクチャの構築:</span> <span>人狼ゲームを用いた検証</span></h1>
+<p class="en" lang="en">A Dialog Architecture Incorporating Mental Model of Typical Others: An Empirical Study Using the Werewolf Game</p>
+<p class="au"><span>墨 泰我</span>, <span>飯田 愛結</span>, <span>奥岡 耕平</span>, <span>大澤 正彦</span></p>
+<p class="ve">人工知能学会全国大会（第40回）, 4H1-OS-4a-06, 2026年6月8日〜12日</p>
+<a class="pdf" href="jsai2026-4h1-os-4a-06.pdf">論文PDFを開く</a>
+<h2>要旨</h2>
+<p class="ab">典型他者モデルは，他者の心的状態や行動の予測や解釈を行う他者モデルを典型的な他者の属性ごとに構築した認知モデルである. 典型他者モデルを適応的に選択することで高精度かつ高速な適応が期待される．既存研究では二値選択を行う単純な環境でのみ有効性が示されており，対話環境での検証は不十分であった．本研究では典型他者モデルを組み込んだ対話アーキテクチャを提案し，人狼ゲームで評価した．人狼ゲームは心的状態の推定が重要で，特に発話傾向や心的状態を役職ごとに分類できるため，典型他者モデルの評価に適している．実験の結果，提案手法はベースラインより村人陣営の勝率を向上させ，対話環境における有効性を示唆した．</p>
+<h2>参考文献</h2>
+<ul class="rf">
+<li>[阿部13] 阿部香澄, 岩崎安希子, 中村友昭, 長井隆行, 横山絢美, 下斗米貴之, 岡田浩之, 大森隆司：子供と遊ぶロボット：心的状態の推定に基づいた行動決定モデルの適用, 日本ロボット学会誌, Vol. 31, No. 3, pp. 263–274 (2013)</li>
+<li>[Bratman 87] Bratman, M.: Intention, plans, and practical reason, University of Chicago Press, Chicago, USA (1987)</li>
+<li>[Iida 24] Iida, A., Okuoka, K., Fukuda, S., Omori, T., Nakashima, R., and Osawa, M.: Integrating Large Language Model and Mental Model of Others: Studies on Dialogue Communication Based on Implicature, in Proceedings of the 12th International Conference on Human-Agent Interaction, HAI ’24, p. 260–269 (2024)</li>
+<li>[片上15] 片上大輔, 鳥海不二夫, 大澤博隆, 稲葉通将, 篠田孝祐, 松原仁：人狼知能プロジェクト, 人工知能, Vol. 30, No. 1, pp. 65–73 (2015)</li>
+<li>[片上18] 片上大輔, 鳥海不二夫, 大澤博隆, 狩野芳伸, 稲葉通将, 大槻恭士：人狼知能研究のすすめ, 知能と情報, Vol. 30, No. 5, pp. 236–244 (2018)</li>
+<li>[長原22] 長原令旺, 田足井昇太, 佐々木康輔隆司, 大澤正彦：繰り返し囚人のジレンマゲームを題材とした典型他者モデルの切り替えによる個人適応(2022)</li>
+<li>[Rao 97] Rao, A. S. and Georgeff, M. P.: Modeling rational agents within a BDI-architecture, in Huhns, M. N. and Singh, M. P. eds., Readings in agents, pp. 317–328, Morgan Kaufmann, San Francisco, CA, USA (1997)</li>
+<li>[横山09] 横山絢美, 大森隆司：協調課題における意図推定に基づく行動決定過程のモデル的解析, 電子情報通信学会論文誌A, Vol. J92-A, No. 11, pp. 734–742 (2009)</li>
+</ul>
+<h2>出典と利用条件</h2>
+<p class="ab">出典: 人工知能学会全国大会論文集 第40回（2026）, 4H1-OS-4a-06. <a href="https://doi.org/10.11517/pjsai.JSAI2026.0_4H1OS4a06">https://doi.org/10.11517/pjsai.JSAI2026.0_4H1OS4a06</a></p><p class="ab">ここに掲載した著作物の利用に関する注意 本著作物の著作権は人工知能学会に帰属します。本著作物は著作権者である人工知能学会の許可のもとに掲載するものです。ご利用に当たっては「著作権法」に従うことをお願いいたします。</p>
+</main>
+<footer><a href="../">PDFを公開している論文</a><br>© 日本大学 文理学部 情報科学科 大澤研究室</footer>
+</body>
+</html>

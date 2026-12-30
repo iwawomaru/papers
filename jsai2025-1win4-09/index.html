@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>大規模言語モデルと認知モデルの統合手法に関するパラメータの影響調査 | 大澤研究室</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="飯田 愛結、大澤 正彦。人工知能学会全国大会（第39回）, 1Win4-09, 2025年5月27日〜30日。">
+<link rel="canonical" href="https://papers.osawa-lab.com/jsai2025-1win4-09/">
+<meta name="citation_title" content="大規模言語モデルと認知モデルの統合手法に関するパラメータの影響調査">
+<meta name="citation_author" content="飯田 愛結">
+<meta name="citation_author" content="大澤 正彦">
+<meta name="citation_publication_date" content="2025">
+<meta name="citation_conference_title" content="人工知能学会全国大会論文集 第39回（2025）">
+<meta name="citation_language" content="ja">
+<meta name="citation_doi" content="10.11517/pjsai.JSAI2025.0_1Win409">
+<meta name="citation_abstract_html_url" content="https://papers.osawa-lab.com/jsai2025-1win4-09/">
+<meta name="citation_pdf_url" content="https://papers.osawa-lab.com/jsai2025-1win4-09/jsai2025-1win4-09.pdf">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f5f7,#10131c);--card:light-dark(#fff,#191e2b);--ink:light-dark(#1b2030,#e9ecf4);--sub:light-dark(#545c70,#a9b1c6);--blue:light-dark(#0020a0,#9db4ff);--line:light-dark(#dde2ea,#2c3446)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;overflow-wrap:anywhere}
+a{color:var(--blue)}
+header,main,footer,.note{max-width:820px;margin:auto;padding-inline:20px}
+header{padding-block:22px}header a{font-weight:700;font-size:20px;text-decoration:none}
+main{background:var(--card);border-radius:28px;padding:36px clamp(20px,6vw,56px) 44px}
+h1{font-size:clamp(25px,5.6vw,34px);line-height:1.4;margin:0 0 10px;text-wrap:balance}h1 span{display:inline-block}
+.en{color:var(--sub);line-height:1.55;margin:0 0 20px}
+.au{font-weight:600;margin:0}.ve{color:var(--sub);margin:0 0 24px}
+.pdf{display:inline-block;background:light-dark(#0020a0,#9db4ff);color:light-dark(#fff,#10131c);font-weight:700;text-decoration:none;padding:10px 24px;border-radius:999px}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+h2{font-size:20px;margin:40px 0 10px;padding-top:28px;border-top:1px solid var(--line)}
+.ab{margin:0}.au span{white-space:nowrap}ol{padding-left:2.2em;margin:0}li{margin-bottom:8px;line-height:1.65;font-size:15px}
+footer{color:var(--sub);font-size:14px;padding-block:24px 40px}
+.note{padding-block:12px;font-size:14px;font-weight:600;color:var(--blue)}
+.ab+.ab{margin-top:10px}.rf{list-style:none;padding:0;margin:0}
+</style>
+</head>
+<body>
+<header><a href="https://osawa-lab.com/">OSAWA lab.</a></header>
+<main>
+<h1><span>大規模言語モデルと認知モデルの統合手法に関する</span> <span>パラメータの影響調査</span></h1>
+<p class="en" lang="en">The Impact of Parameters on Methods for Integrating Large Language Models and Cognitive Models</p>
+<p class="au"><span>飯田 愛結</span>, <span>大澤 正彦</span></p>
+<p class="ve">人工知能学会全国大会（第39回）, 1Win4-09, 2025年5月27日〜30日</p>
+<a class="pdf" href="jsai2025-1win4-09.pdf">論文PDFを開く</a>
+<h2>要旨</h2>
+<p class="ab">著者らによる先行研究では大規模言語モデル(LLM) と人の認知プロセスのモデルである認知モデル(CM) を統合することで，LLMが苦手である”意図を踏まえた発話”を生成できることを示した．具体的には，認知モデルに大規模言語モデルを組み込むLLM Embedded in CM(LEC) と大規模言語モデルに認知モデルを組み込むCM Embedded in LLM(CEL) という2種類の統合手法を提案した．また実験の結果LECが他者の意図を踏まえた応答をすることに優れていた．しかし，先行研究ではChatGPTを利用して実験を行っており，LLMのパラメータによる影響を調べることができなかった．本研究では，OpenAI社が提供するgptのAPIを用いて実験を行い，パラメータによって意図を踏まえた応答の性能がどのように変化するかを調べた．実験では，LLMのバージョンを固定した上でTemperature，Top P，Max tokensの3つのパラメータをそれぞれ変化させ，発話生成の成功率を比較した．結果，著者らが提案したLECが一貫して成功率が高く，LECがどのパラメータにおいても高い性能を持つことが示唆された．</p>
+<h2>参考文献</h2>
+<ul class="rf">
+<li>[Bommasani 22] Bommasani, R. and other, : On the Opportunities and Risks of Foundation Models (2022)</li>
+<li>[Brown 20] Brown, T., et al.: Language models are few-shot learners, Advances in neural information processing systems, Vol. 33, pp. 1877–1901 (2020)</li>
+<li>[Grice 75] Grice, H. P.: Logic and conversation, in Speech acts, pp. 41–58, Brill, Leiden, The Netherlands (1975)</li>
+<li>[Hu 23] Hu, J., Floyd, S., Jouravlev, O., Fedorenko, E., and Gibson, E.: A fine-grained comparison of pragmatic language understanding in humans and language models, in Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics, pp. 4194–4213, Toronto, Canada (2023), Association for Computational Linguistics</li>
+<li>[飯田24a] 飯田愛結, 大澤正彦：言外の意味を踏まえたシチュエーションデータベースの構想, 信学技報, Vol. 124, No. 143, pp. 22–27 (2024)</li>
+<li>[Iida 24b] Iida, A., Okuoka, K., Fukuda, S., Omori, T., Nakashima, R., and Osawa, M.: Integrating Large Language Model and Mental Model of Others: Studies on Dialogue Communication Based on Implicature, in Proceedings of the 12th International Conference on Human-Agent Interaction (HAI ’24) (2024)</li>
+<li>[Kosinski 23] Kosinski, M.: Theory of Mind Might Have Spontaneously Emerged in Large Language Models (2023)</li>
+<li>[Levinson 00] Levinson, S. C.: Presumptive meanings: The theory of generalized conversational implicature, MIT press, Cambridge, MA, USA (2000)</li>
+<li>[Mahowald 23] Mahowald, K., Ivanova, A. A., Blank, I. A., Kanwisher, N., Tenenbaum, J. B., and Fedorenko, E.: Dissociating language and thought in large language models: a cognitive perspective (2023)</li>
+<li>[OpenAI 23] OpenAI, : GPT-4 Technical Report (2023)</li>
+<li>[Ouyang 22] Ouyang, L., et al.: Training language models to follow instructions with human feedback (2022)</li>
+<li>[Peters 23] Peters, H. and Matz, S.: Large Language Models Can Infer Psychological Dispositions of Social Media Users (2023)</li>
+<li>[Ruis 22] Ruis, L., Khan, A., Biderman, S., Hooker, S., Rocktäschel, T., and Grefenstette, E.: Large language models are not zero-shot communicators (2022)</li>
+<li>[Sap 22] Sap, M., Le Bras, R., Fried, D., and Choi, Y.: Neural Theory-of-Neural Theory-of-Mind? On the Limits of Social Intelligence in Large LMs, in Proceedings of the 2022 Conference on Empirical Methods in Natural Language Processing, pp. 3762–3780, Abu Dhabi, United Arab Emirates (2022), Association for Computational Linguistics</li>
+<li>[Wei 22] Wei, J., Wang, X., Schuurmans, D., Bosma, M., Xia, F., Chi, E., Le, Q. V., Zhou, D., et al.: Chain-of-thought prompting elicits reasoning in large language models, Advances in Neural Information Processing Systems, Vol. 35, pp. 24824–24837 (2022)</li>
+<li>[Yule 96] Yule, G.: Pragmatics, Oxford university press, Oxford (1996)</li>
+</ul>
+<h2>出典と利用条件</h2>
+<p class="ab">出典: 人工知能学会全国大会論文集 第39回（2025）, 1Win4-09. <a href="https://doi.org/10.11517/pjsai.JSAI2025.0_1Win409">https://doi.org/10.11517/pjsai.JSAI2025.0_1Win409</a></p><p class="ab">ここに掲載した著作物の利用に関する注意 本著作物の著作権は人工知能学会に帰属します。本著作物は著作権者である人工知能学会の許可のもとに掲載するものです。ご利用に当たっては「著作権法」に従うことをお願いいたします。</p>
+</main>
+<footer><a href="../">PDFを公開している論文</a><br>© 日本大学 文理学部 情報科学科 大澤研究室</footer>
+</body>
+</html>

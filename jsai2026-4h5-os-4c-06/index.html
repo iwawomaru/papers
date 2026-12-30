@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>認知モデルを統合した意図を読む対話型AIの評価: 人間と大規模言語モデルはそれぞれ発話をどのように評価するか | 大澤研究室</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="飯田 愛結、大澤 正彦。人工知能学会全国大会（第40回）, 4H5-OS-4c-06, 2026年6月8日〜12日。">
+<link rel="canonical" href="https://papers.osawa-lab.com/jsai2026-4h5-os-4c-06/">
+<meta name="citation_title" content="認知モデルを統合した意図を読む対話型AIの評価: 人間と大規模言語モデルはそれぞれ発話をどのように評価するか">
+<meta name="citation_author" content="飯田 愛結">
+<meta name="citation_author" content="大澤 正彦">
+<meta name="citation_publication_date" content="2026">
+<meta name="citation_conference_title" content="人工知能学会全国大会論文集 第40回（2026）">
+<meta name="citation_language" content="ja">
+<meta name="citation_doi" content="10.11517/pjsai.JSAI2026.0_4H5OS4c06">
+<meta name="citation_abstract_html_url" content="https://papers.osawa-lab.com/jsai2026-4h5-os-4c-06/">
+<meta name="citation_pdf_url" content="https://papers.osawa-lab.com/jsai2026-4h5-os-4c-06/jsai2026-4h5-os-4c-06.pdf">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f5f7,#10131c);--card:light-dark(#fff,#191e2b);--ink:light-dark(#1b2030,#e9ecf4);--sub:light-dark(#545c70,#a9b1c6);--blue:light-dark(#0020a0,#9db4ff);--line:light-dark(#dde2ea,#2c3446)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;overflow-wrap:anywhere}
+a{color:var(--blue)}
+header,main,footer,.note{max-width:820px;margin:auto;padding-inline:20px}
+header{padding-block:22px}header a{font-weight:700;font-size:20px;text-decoration:none}
+main{background:var(--card);border-radius:28px;padding:36px clamp(20px,6vw,56px) 44px}
+h1{font-size:clamp(25px,5.6vw,34px);line-height:1.4;margin:0 0 10px;text-wrap:balance}h1 span{display:inline-block}
+.en{color:var(--sub);line-height:1.55;margin:0 0 20px}
+.au{font-weight:600;margin:0}.ve{color:var(--sub);margin:0 0 24px}
+.pdf{display:inline-block;background:light-dark(#0020a0,#9db4ff);color:light-dark(#fff,#10131c);font-weight:700;text-decoration:none;padding:10px 24px;border-radius:999px}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+h2{font-size:20px;margin:40px 0 10px;padding-top:28px;border-top:1px solid var(--line)}
+.ab{margin:0}.au span{white-space:nowrap}ol{padding-left:2.2em;margin:0}li{margin-bottom:8px;line-height:1.65;font-size:15px}
+footer{color:var(--sub);font-size:14px;padding-block:24px 40px}
+.note{padding-block:12px;font-size:14px;font-weight:600;color:var(--blue)}
+.ab+.ab{margin-top:10px}.rf{list-style:none;padding:0;margin:0}
+</style>
+</head>
+<body>
+<header><a href="https://osawa-lab.com/">OSAWA lab.</a></header>
+<main>
+<h1><span>認知モデルを統合した意図を読む</span> <span>対話型AIの評価:</span> <span>人間と大規模言語モデルは</span> <span>それぞれ発話をどのように評価するか</span></h1>
+<p class="en" lang="en">Evaluating an Intent-Comprehending Conversational AI Integrating Cognitive Models: How Humans and Large Language Models Evaluate Utterances</p>
+<p class="au"><span>飯田 愛結</span>, <span>大澤 正彦</span></p>
+<p class="ve">人工知能学会全国大会（第40回）, 4H5-OS-4c-06, 2026年6月8日〜12日</p>
+<a class="pdf" href="jsai2026-4h5-os-4c-06.pdf">論文PDFを開く</a>
+<h2>要旨</h2>
+<p class="ab">大規模言語モデル（LLM）は，他者の発話と意図が乖離する場合，意図を踏まえた発話生成が困難である．著者らは認知モデルと統合することでこの問題を解決する手法を提案したが，評価は人手であった．本研究の目的は，意図を踏まえた発話の自動評価実現に向けて，評価を行う際のLLMと人間の違いを明らかにすることである．意図を踏まえた応答が求められるシチュエーションにおいて，様々なモデル・パラメータのLLMで発話を生成し，LLMと人間の評価者が評価を行った．結果，LLMは「意図理解」と「応答の適切性」を考慮するが，評価者は前者のみを考慮していた．この違いにより，パラメータによっては適切な応答が生成されない低性能なモデルの評価で両者の間に乖離が見られたが，高性能なモデルでは概ね一致した．</p>
+<h2>参考文献</h2>
+<ul class="rf">
+<li>[Bratman 87] Bratman, M.: Intention, plans, and practical reason, University of Chicago Press, Chicago, USA (1987)</li>
+<li>[Hu 23] Hu, J., Floyd, S., Jouravlev, O., Fedorenko, E., and Gibson, E.: A fine-grained comparison of pragmatic language understanding in humans and language models, in Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics, pp. 4194–4213, Toronto, Canada (2023), Association for Computational Linguistics</li>
+<li>[Iida 24] Iida, A., Okuoka, K., Fukuda, S., Omori, T., Nakashima, R., and Osawa, M.: Integrating Large Language Model and Mental Model of Others: Studies on Dialogue Communication Based on Implicature, in Proceedings of the 12th International Conference on Human-Agent Interaction, pp. 260–269 (2024)</li>
+<li>[飯田26a] 飯田愛結, 大澤正彦：大規模言語モデルの性能に伴って向上しない意図推定能力は認知モデルと統合することで向上する, 言語処理学会第32回年次大会（NLP2026）論文集(2026)</li>
+<li>[Iida 26b] Iida, A., Okuoka, K., Omori, T., Nakashima, R., and Osawa, M.: LLM-Based Evaluation of Utterances with Implicature Understanding: A Preliminary Study, in Proceedings of the 13th International Conference on Human-Agent Interaction, HAI ’25, p. 485–487 (2026)</li>
+<li>[Mahowald 23] Mahowald, K., Ivanova, A. A., Blank, I. A., Kanwisher, N., Tenenbaum, J. B., and Fedorenko, E.: Dissociating language and thought in large language models: a cognitive perspective (2023)</li>
+<li>[Rao 97] Rao, A. S. and Georgeff, M. P.: Modeling rational agents within a BDI-architecture, in Huhns, M. N. and Singh, M. P. eds., Readings in agents, pp. 317–328, Morgan Kaufmann, San Francisco, CA, USA (1997)</li>
+<li>[Ruis 22] Ruis, L., Khan, A., Biderman, S., Hooker, S., Rocktäschel, T., and Grefenstette, E.: Large language models are not zero-shot communicators (2022)</li>
+</ul>
+<h2>出典と利用条件</h2>
+<p class="ab">出典: 人工知能学会全国大会論文集 第40回（2026）, 4H5-OS-4c-06. <a href="https://doi.org/10.11517/pjsai.JSAI2026.0_4H5OS4c06">https://doi.org/10.11517/pjsai.JSAI2026.0_4H5OS4c06</a></p><p class="ab">ここに掲載した著作物の利用に関する注意 本著作物の著作権は人工知能学会に帰属します。本著作物は著作権者である人工知能学会の許可のもとに掲載するものです。ご利用に当たっては「著作権法」に従うことをお願いいたします。</p>
+</main>
+<footer><a href="../">PDFを公開している論文</a><br>© 日本大学 文理学部 情報科学科 大澤研究室</footer>
+</body>
+</html>
