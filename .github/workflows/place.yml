@@ -1,0 +1,27 @@
+name: place
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/place.yml"]
+permissions:
+  contents: write
+jobs:
+  place:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -euo pipefail
+          f=upload-8bfc5e4778f20042.zip
+          echo "6da2c95aee477893fdff0cd67285e15970aa3c5c5f2119e13073294c7fb495db  $f" | sha256sum -c -
+          unzip -o -q "$f"
+          git rm -q --cached "$f"
+          rm "$f"
+          find . -type f -not -path './.git/*' -not -path './.github/*' -not -name CNAME -print0 | LC_ALL=C sort -z | xargs -0 sha256sum > /tmp/sums.txt
+          wc -l < /tmp/sums.txt
+          sha256sum /tmp/sums.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Add paper pages"
+          git push
