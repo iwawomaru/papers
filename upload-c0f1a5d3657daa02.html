@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>意図を読むAIの実現に向けて: 対話型生成AIと他者モデルの統合を例に | 大澤研究室</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="飯田 愛結、阿部 将樹、奥岡 耕平、福田 聡子、大森 隆司、中島 亮一、大澤 正彦。HAIシンポジウム2024、G-28。">
+<link rel="canonical" href="https://papers.osawa-lab.com/hai2024-g-28/">
+<meta name="citation_title" content="意図を読むAIの実現に向けて: 対話型生成AIと他者モデルの統合を例に">
+<meta name="citation_author" content="飯田 愛結">
+<meta name="citation_author" content="阿部 将樹">
+<meta name="citation_author" content="奥岡 耕平">
+<meta name="citation_author" content="福田 聡子">
+<meta name="citation_author" content="大森 隆司">
+<meta name="citation_author" content="中島 亮一">
+<meta name="citation_author" content="大澤 正彦">
+<meta name="citation_publication_date" content="2024/03/06">
+<meta name="citation_conference_title" content="HAIシンポジウム2024">
+<meta name="citation_language" content="ja">
+<meta name="citation_abstract_html_url" content="https://papers.osawa-lab.com/hai2024-g-28/">
+<meta name="citation_pdf_url" content="https://papers.osawa-lab.com/hai2024-g-28/hai2024-g-28.pdf">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f5f7,#10131c);--card:light-dark(#fff,#191e2b);--ink:light-dark(#1b2030,#e9ecf4);--sub:light-dark(#545c70,#a9b1c6);--blue:light-dark(#0020a0,#9db4ff);--line:light-dark(#dde2ea,#2c3446)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;overflow-wrap:anywhere}
+a{color:var(--blue)}
+header,main,footer,.note{max-width:820px;margin:auto;padding-inline:20px}
+header{padding-block:22px}header a{font-weight:700;font-size:20px;text-decoration:none}
+main{background:var(--card);border-radius:28px;padding:36px clamp(20px,6vw,56px) 44px}
+h1{font-size:clamp(25px,5.6vw,34px);line-height:1.4;margin:0 0 10px;text-wrap:balance}h1 span{display:inline-block}
+.en{color:var(--sub);line-height:1.55;margin:0 0 20px}
+.au{font-weight:600;margin:0}.ve{color:var(--sub);margin:0 0 24px}
+.pdf{display:inline-block;background:light-dark(#0020a0,#9db4ff);color:light-dark(#fff,#10131c);font-weight:700;text-decoration:none;padding:10px 24px;border-radius:999px}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+h2{font-size:20px;margin:40px 0 10px;padding-top:28px;border-top:1px solid var(--line)}
+.ab{margin:0}.au span{white-space:nowrap}ol{padding-left:2.2em;margin:0}li{margin-bottom:8px;line-height:1.65;font-size:15px}
+footer{color:var(--sub);font-size:14px;padding-block:24px 40px}
+.note{padding-block:12px;font-size:14px;font-weight:600;color:var(--blue)}
+</style>
+</head>
+<body>
+<header><a href="https://osawa-lab.com/">OSAWA lab.</a></header>
+<main>
+<h1><span>意図を読むAIの実現に向けて:</span> <span>対話型生成AIと他者モデルの統合を例に</span></h1>
+<p class="en" lang="en">Towards Realizing AI that Comprehends Intentions: Integrating Large Language Model and Model of Others</p>
+<p class="au"><span>飯田 愛結</span>, <span>阿部 将樹</span>, <span>奥岡 耕平</span>, <span>福田 聡子</span>, <span>大森 隆司</span>, <span>中島 亮一</span>, <span>大澤 正彦</span></p>
+<p class="ve">HAIシンポジウム2024, G-28, 2024年3月6日</p>
+<a class="pdf" href="hai2024-g-28.pdf">論文PDFを開く</a>
+<h2>要旨</h2>
+<p class="ab">近年，対話型生成AIの発展が目覚ましく，人間と遜色のないパフォーマンスを発揮する場面も多い．しかし，人間が比較的容易に行っている“言外の意味を踏まえた対話コミュニケーション”の精度が高いとは言い難い．本研究では，対話型生成AIを自己/他者モデルと統合することで，この問題の解決を試みる．具体的には，信念・願望・意図から構成される自己/他者モデルをもった対話アーキテクチャを2つの方法で対話型生成AIと統合し，その性能を評価した．統合方法の1つは，他者モデルのモジュールを対話型生成AIで置き換えるLEC(LLM Embedded in Cognitive Architecture)であり，もう1つは，対話型生成AIに他者モデルをプロンプトとして埋め込むCEL(Cognitive Architecture Embedded in LLM)である．結果，LECがCELを大きく上回る性能改善を実現し，言外の意味を踏まえた応答ができた．また，近年の対話型生成AIの急速な発展に鑑みて，今回の成果がすぐに対話型生成AI単独で実現できる可能性も検討した．その上で，自己/他者モデルとの統合が普遍的な研究アプローチとして確立する可能性と，筆者らが考える意図を読むAIの展望について説明する．</p>
+<h2>参考文献</h2>
+<ol>
+<li>Mahowald, K., et al.: Dissociating language and thought in large language models: a cognitive perspective (2023).</li>
+<li>Hu, J., et al.: A fine-grained comparison of pragmatic language understanding in humans and language models, in ACL, pp. 4194–4213 (2023).</li>
+<li>Ruis, L., et al.: Large language models are not zero-shot communicators (2022).</li>
+<li>Grice, H. P.: Logic and conversation, Brill, 41–58 pp. (1975).</li>
+<li>Yule, G.: Pragmatics, Oxford university press (1996).</li>
+<li>Presumptive meanings: The theory of generalized conversational implicature, MIT press (2000).</li>
+<li>大澤正彦, 奧岡耕平, 坂本孝丈, 市川淳, 今井倫太：認知的インタラクションフレームワークに基づいた他者モデルの提案, HAIシンポジウム (2020).</li>
+<li>Bommasani, R. and other: On the Opportunities and Risks of Foundation Models (2022).</li>
+<li>Brown, T., et al.: Language models are few-shot learners, Advances in neural information processing systems, Vol. 33, pp. 1877–1901 (2020).</li>
+<li>OpenAI: GPT-4 Technical Report (2023).</li>
+<li>Peters, H. and Matz, S.: Large Language Models Can Infer Psychological Dispositions of Social Media Users, arXiv preprint arXiv:2309.08631 (2023).</li>
+<li>Ouyang, L., et al.: Training language models to follow instructions with human feedback (2022).</li>
+<li>Kosinski, M.: Theory of Mind Might Have Spontaneously Emerged in Large Language Models (2023).</li>
+<li>Sap, M., et al.: Neural Theory-of-Mind? On the Limits of Social Intelligence in Large LMs, in EMNLP, pp. 3762–3780 (2022).</li>
+<li>横山絢美, 大森隆司：協調課題における意図推定に基づく行動決定過程のモデル的解析, 電子情報通信学会論文誌 A, Vol. J92-A, No. 11, pp. 734–742 (2009).</li>
+<li>坂本孝丈, 竹内勇剛：身体的なインタラクションを通した他者性の認知過程の検討, HAIシンポジウム (2013).</li>
+<li>Komatsu, T. and Yamada, S.: Effects of adaptation gap on user&#x27;s variation of impressions of artificial agents, Proc. WMSCI (2010).</li>
+<li>Komatsu, T. and Yamada, S.: Adaptation gap hypothesis: How differences between users&#x27; expected and perceived agent functions affect their subjective impression, Journal of Systemics, Cybernetics and Informatics, Vol. 9, No. 1, pp. 67–74 (2011).</li>
+<li>Komatsu, T., Kurosawa, R. and Yamada, S.: How does the difference between users&#x27; expectations and perceptions about a robotic agent affect their behavior?, International Journal of Social Robotics, Vol. 4, No. 2, pp. 109–116 (2012).</li>
+<li>Dennett, D. C.: The intentional stance, MIT press (1989).</li>
+<li>Bratman, M.: Intention, plans, and practical reason (1987).</li>
+<li>Rao, A. S. and Georgeff, M. P.: Modeling rational agents within a BDI-architecture, Readings in agents, pp. 317–328 (1997).</li>
+<li>Wei, J., Wang, X., Schuurmans, D., Bosma, M., Xia, F., Chi, E., Le, Q. V., Zhou, D., et al.: Chain-of-thought prompting elicits reasoning in large language models, Advances in Neural Information Processing Systems, Vol. 35, pp. 24824–24837 (2022).</li>
+</ol>
+</main>
+<footer><a href="../">PDFを公開している論文</a><br>© 日本大学 文理学部 情報科学科 大澤研究室</footer>
+</body>
+</html>
