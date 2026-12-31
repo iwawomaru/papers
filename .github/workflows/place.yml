@@ -1,0 +1,30 @@
+name: place
+on:
+  push:
+    paths: ['.github/workflows/place.yml']
+permissions:
+  contents: write
+jobs:
+  place:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -euo pipefail
+          want="49e34164a8bd008bf6446423b2f257d1371b47aac81ed33708dbecbce45c5b09"
+          for h in $want; do
+            f=""
+            for z in *.zip; do
+              if [ "$(sha256sum "$z" | cut -d' ' -f1)" = "$h" ]; then f="$z"; fi
+            done
+            test -n "$f"
+            unzip -qo "$f"
+            git rm -q --cached "$f"
+            rm "$f"
+          done
+          ls
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "Add paper pages"
+          git push
