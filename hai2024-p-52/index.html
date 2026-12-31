@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>大規模言語モデルを用いたメンタリングシステムの開発に向けて | 大澤研究室</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="大美浪 海晟、佐藤 匠、奥岡 耕平、佐々木 康輔、森口 昌和、野田 尚志、大森 隆司、大澤 正彦。HAIシンポジウム2024, P-52, 2024年3月5日〜6日。">
+<link rel="canonical" href="https://papers.osawa-lab.com/hai2024-p-52/">
+<meta name="citation_title" content="大規模言語モデルを用いたメンタリングシステムの開発に向けて">
+<meta name="citation_author" content="大美浪 海晟">
+<meta name="citation_author" content="佐藤 匠">
+<meta name="citation_author" content="奥岡 耕平">
+<meta name="citation_author" content="佐々木 康輔">
+<meta name="citation_author" content="森口 昌和">
+<meta name="citation_author" content="野田 尚志">
+<meta name="citation_author" content="大森 隆司">
+<meta name="citation_author" content="大澤 正彦">
+<meta name="citation_publication_date" content="2024">
+<meta name="citation_conference_title" content="HAIシンポジウム2024">
+<meta name="citation_language" content="ja">
+<meta name="citation_abstract_html_url" content="https://papers.osawa-lab.com/hai2024-p-52/">
+<meta name="citation_pdf_url" content="https://papers.osawa-lab.com/hai2024-p-52/hai2024-p-52.pdf">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f5f7,#10131c);--card:light-dark(#fff,#191e2b);--ink:light-dark(#1b2030,#e9ecf4);--sub:light-dark(#545c70,#a9b1c6);--blue:light-dark(#0020a0,#9db4ff);--line:light-dark(#dde2ea,#2c3446)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;overflow-wrap:anywhere}
+a{color:var(--blue)}
+header,main,footer,.note{max-width:820px;margin:auto;padding-inline:20px}
+header{padding-block:22px}header a{font-weight:700;font-size:20px;text-decoration:none}
+main{background:var(--card);border-radius:28px;padding:36px clamp(20px,6vw,56px) 44px}
+h1{font-size:clamp(25px,5.6vw,34px);line-height:1.4;margin:0 0 10px;text-wrap:balance}h1 span{display:inline-block}
+.en{color:var(--sub);line-height:1.55;margin:0 0 20px}
+.au{font-weight:600;margin:0}.ve{color:var(--sub);margin:0 0 24px}
+.pdf{display:inline-block;background:light-dark(#0020a0,#9db4ff);color:light-dark(#fff,#10131c);font-weight:700;text-decoration:none;padding:10px 24px;border-radius:999px}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+h2{font-size:20px;margin:40px 0 10px;padding-top:28px;border-top:1px solid var(--line)}
+.ab{margin:0}.au span{white-space:nowrap}ol{padding-left:2.2em;margin:0}li{margin-bottom:8px;line-height:1.65;font-size:15px}
+footer{color:var(--sub);font-size:14px;padding-block:24px 40px}
+.note{padding-block:12px;font-size:14px;font-weight:600;color:var(--blue)}
+.ab+.ab{margin-top:10px}.rf{list-style:none;padding:0;margin:0}
+</style>
+</head>
+<body>
+<header><a href="https://osawa-lab.com/">OSAWA lab.</a></header>
+<main>
+<h1><span>大規模言語モデルを用いた</span> <span>メンタリングシステムの</span> <span>開発に向けて</span></h1>
+<p class="au"><span>大美浪 海晟</span>, <span>佐藤 匠</span>, <span>奥岡 耕平</span>, <span>佐々木 康輔</span>, <span>森口 昌和</span>, <span>野田 尚志</span>, <span>大森 隆司</span>, <span>大澤 正彦</span></p>
+<p class="ve">HAIシンポジウム2024, P-52, 2024年3月5日〜6日</p>
+<a class="pdf" href="hai2024-p-52.pdf">論文PDFを開く</a>
+<h2>要旨</h2>
+<p class="ab">探究学習において, 学習者に対するメンタリングは学習者の探究活動を支援する上で重要である. しかし, 教員の負荷が大きい現在の教育現場において１対１のメンタリングを導入することは困難である. そこで本研究では大規模言語モデルを用いてチャットによるメンタリングを行うメンタリングシステムを提案する. 提案システムでは, メンタリングにおいて効果的に相談者の問いを深めるための質問を設計する指針である「問いのデザイン」に基づいて対話を行う. また, 提案するメンタリングシステムを用いて大学生を対象に実験を行い, 実現に向けた課題や有効性を検証した.</p>
+<h2>参考文献</h2>
+<ol>
+<li>金井達亮. 探究学習に初めて取り組む高校教師の経験―指導への意識の問い直しについての語りに着目して―. 教師学研究, Vol. 24, No. 2, pp. 39–48, 2021.</li>
+<li>文部科学省. 【総合的な探究の時間編】高等学校学習指導要領（平成30年告示）解説, 2018.</li>
+<li>佐々木康輔, 田足井昇太, 森口昌和, 野田尚志, 大森隆司, 宮田章裕, 大澤正彦. 問いかけ文の半自動生成機能付チャットシステムによるメンタリングの試み. HCS, pp. 112–117, 2023.</li>
+<li>大美浪海晟, 田足井昇太, 奥岡耕平, 佐々木康輔, 森口昌和, 野田尚志, 大森隆司, 大澤正彦. メンタリングにおける相談者への問いかけ文生成システムのメンターに対する影響の評価. 電子情報通信学会教育工学研究会, pp. 5–9, 2024.</li>
+<li>麓仁美. 組織における協力行動のマネジメント：仕事の設計がメンタリング行動と向社会的モチベーションに与える影響. 組織科学, Vol. 53, No. 2, pp. 43–56, 2019.</li>
+<li>久村恵子. メンタリングの概念と効果に関する考察. 経営行動科学, Vol. 11, No. 2, pp. 81–100, 1997.</li>
+<li>K. E Kram. Mentoring at work: Developmental relationships in organizational life. University Press of America, 1988.</li>
+<li>脇本健弘, 苅宿俊文, 八重樫文, 望月俊男, 中原淳. 初任教師が感じる課題に焦点化したメンタリングを支援するシステムの開発と評価. 教育システム情報学会誌, Vol. 30, No. 2, pp. 160–171, 2013.</li>
+<li>富澤浩樹, 川乗賀也. 「こころの相談窓口」への誘導を目的とした若年層向けチャットボットシステムに関する考察. 経営情報学会全国研究発表大会要旨集, Vol. 202011, pp. 285–288, 2021.</li>
+</ol>
+</main>
+<footer><a href="../">PDFを公開している論文</a><br>© 日本大学 文理学部 情報科学科 大澤研究室</footer>
+</body>
+</html>
