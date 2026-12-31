@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>大規模言語モデルのテキスト生成には個性が出るか：Big-5スコアに基づいた言語生成の評価 | 大澤研究室</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="田中 葉月、中島 亮一、大澤 正彦。HAIシンポジウム2025, P1-5, 2025年2月28日〜3月1日。">
+<link rel="canonical" href="https://papers.osawa-lab.com/hai2025-p1-5/">
+<meta name="citation_title" content="大規模言語モデルのテキスト生成には個性が出るか：Big-5スコアに基づいた言語生成の評価">
+<meta name="citation_author" content="田中 葉月">
+<meta name="citation_author" content="中島 亮一">
+<meta name="citation_author" content="大澤 正彦">
+<meta name="citation_publication_date" content="2025">
+<meta name="citation_conference_title" content="HAIシンポジウム2025">
+<meta name="citation_language" content="ja">
+<meta name="citation_abstract_html_url" content="https://papers.osawa-lab.com/hai2025-p1-5/">
+<meta name="citation_pdf_url" content="https://papers.osawa-lab.com/hai2025-p1-5/hai2025-p1-5.pdf">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f5f7,#10131c);--card:light-dark(#fff,#191e2b);--ink:light-dark(#1b2030,#e9ecf4);--sub:light-dark(#545c70,#a9b1c6);--blue:light-dark(#0020a0,#9db4ff);--line:light-dark(#dde2ea,#2c3446)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;overflow-wrap:anywhere}
+a{color:var(--blue)}
+header,main,footer,.note{max-width:820px;margin:auto;padding-inline:20px}
+header{padding-block:22px}header a{font-weight:700;font-size:20px;text-decoration:none}
+main{background:var(--card);border-radius:28px;padding:36px clamp(20px,6vw,56px) 44px}
+h1{font-size:clamp(25px,5.6vw,34px);line-height:1.4;margin:0 0 10px;text-wrap:balance}h1 span{display:inline-block}
+.en{color:var(--sub);line-height:1.55;margin:0 0 20px}
+.au{font-weight:600;margin:0}.ve{color:var(--sub);margin:0 0 24px}
+.pdf{display:inline-block;background:light-dark(#0020a0,#9db4ff);color:light-dark(#fff,#10131c);font-weight:700;text-decoration:none;padding:10px 24px;border-radius:999px}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+h2{font-size:20px;margin:40px 0 10px;padding-top:28px;border-top:1px solid var(--line)}
+.ab{margin:0}.au span{white-space:nowrap}ol{padding-left:2.2em;margin:0}li{margin-bottom:8px;line-height:1.65;font-size:15px}
+footer{color:var(--sub);font-size:14px;padding-block:24px 40px}
+.note{padding-block:12px;font-size:14px;font-weight:600;color:var(--blue)}
+.ab+.ab{margin-top:10px}.rf{list-style:none;padding:0;margin:0}
+</style>
+</head>
+<body>
+<header><a href="https://osawa-lab.com/">OSAWA lab.</a></header>
+<main>
+<h1><span>大規模言語モデルのテキスト生成には</span> <span>個性が出るか：</span> <span>Big-5スコアに基づいた言語生成の評価</span></h1>
+<p class="en" lang="en">Do Large Language Models Generate Dialogues Based On Their Big-5 Personality?</p>
+<p class="au"><span>田中 葉月</span>, <span>中島 亮一</span>, <span>大澤 正彦</span></p>
+<p class="ve">HAIシンポジウム2025, P1-5, 2025年2月28日〜3月1日</p>
+<a class="pdf" href="hai2025-p1-5.pdf">論文PDFを開く</a>
+<h2>要旨</h2>
+<p class="ab">大規模言語モデル（LLM）が特定のパーソナリティを反映したふるまいができるかを検討した．具体的には，Big-5尺度の数値をLLMに与え，その特性に基づいた会話テキストを生成させた．そして人間の評価者が，そのテキストからLLMのパーソナリティを推定した．その結果，各パーソナリティ特性について，ある程度はその高低を反映したテキストを生成できることが示唆された．特に，外向性については，生成テキストからその高低が相手に伝わりやすい．</p>
+<h2>参考文献</h2>
+<ol>
+<li>倉本到, 安田淳志, 山本景子, 水口充, 辻野嘉宏, “対話エージェントへの「個性」の付与: 意思決定支援システムに対する影響”, 2012-Interaction, 2012.</li>
+<li>小川義人, 宮澤幸希, 菊池英明,“自己開示による音声対話エージェントへのパーソナリティ付与”, ヒューマンインタフェース学会論文誌Vol.15 No.4, 2013.</li>
+<li>杉崎光一, 阿部雅人, 全邦釘, “大規模言語モデルの専門領域への適用に関する検討”, AI・データサイエンス論文集4巻3号, 2023.</li>
+<li>Cheng Li, Ziang Leng, Chenxi Yan, Junyi Shen, Hao Wang, Weishi MI, Yaying Fei, Xiaoyang Feng, Song Yan, HaoSheng Wang, Linkang Zhan, Yaokai Jia, Pingyu Wu, Haozhen Sun, “ChatHaruhi: Reviving Anime Character in Reality via Large Language Model”, arXiv:2308.09597 v1[cs.CL], 2023.</li>
+<li>Greg Serapio-Garcıa, Mustafa Safdari, Clement Crepy, Luning Sun, Stephen Fitz, Peter Romero, Marwa Abdulhai, Aleksandra Faust, Maja Mataric, “Personality Traits in Large Language Models”, arXiv:2307.00184v3 [cs.CL], 2023.</li>
+<li>和田さゆり, “性格特性用語を用いたBig Five尺度の作成”, 心理学研究, Vol.67, No.1, pp.61-67, 1996.</li>
+<li>田中葉月, 飯田愛結, 福田聡子, 中島亮一, 大澤正彦, “大規模言語モデルは個性を持つか?：Big-5モデルを付与した大規模言語モデルの応答の観察”,HAIシンポジウム,2024.</li>
+<li>小塩真司, 阿部晋吾, カトローニピノ, “日本語版Ten Item Personality Inventory（TIPI-J）作成の試み”, パーソナリティ研究, 2012.</li>
+<li>L. R. Goldberg. “A broad-bandwidth, public domain, personality inventory measuring the lower-level facets of several Five-Factor models.” Personality Psychology in Europe,1999.</li>
+<li>O. P. John and S.Srivastava. “The Big Five trait taxonomy: History, measurement, and theoretical perspectives.”,Theory and Research, volume 2, Guilford Press, New York, 1999.</li>
+<li>狩野芳伸, “生成系AIと自然言語処理研究”, デジタル関係制度改革検討会デジタル法制ワーキンググループ第一回会合, 2023.</li>
+<li>児玉龍彦, “ChatGPTの可能性と危険性：ハルシネーション問題”, 医学のあゆみVol.286 No.9, 2023.</li>
+</ol>
+</main>
+<footer><a href="../">PDFを公開している論文</a><br>© 日本大学 文理学部 情報科学科 大澤研究室</footer>
+</body>
+</html>

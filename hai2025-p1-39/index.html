@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>遺伝的アルゴリズムを用いたエージェントの価値観最適化手法の構想 | 大澤研究室</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="岩崎 真衣、飯田 愛結、大澤 正彦。HAIシンポジウム2025, P1-39, 2025年2月28日〜3月1日。">
+<link rel="canonical" href="https://papers.osawa-lab.com/hai2025-p1-39/">
+<meta name="citation_title" content="遺伝的アルゴリズムを用いたエージェントの価値観最適化手法の構想">
+<meta name="citation_author" content="岩崎 真衣">
+<meta name="citation_author" content="飯田 愛結">
+<meta name="citation_author" content="大澤 正彦">
+<meta name="citation_publication_date" content="2025">
+<meta name="citation_conference_title" content="HAIシンポジウム2025">
+<meta name="citation_language" content="ja">
+<meta name="citation_abstract_html_url" content="https://papers.osawa-lab.com/hai2025-p1-39/">
+<meta name="citation_pdf_url" content="https://papers.osawa-lab.com/hai2025-p1-39/hai2025-p1-39.pdf">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f5f7,#10131c);--card:light-dark(#fff,#191e2b);--ink:light-dark(#1b2030,#e9ecf4);--sub:light-dark(#545c70,#a9b1c6);--blue:light-dark(#0020a0,#9db4ff);--line:light-dark(#dde2ea,#2c3446)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;overflow-wrap:anywhere}
+a{color:var(--blue)}
+header,main,footer,.note{max-width:820px;margin:auto;padding-inline:20px}
+header{padding-block:22px}header a{font-weight:700;font-size:20px;text-decoration:none}
+main{background:var(--card);border-radius:28px;padding:36px clamp(20px,6vw,56px) 44px}
+h1{font-size:clamp(25px,5.6vw,34px);line-height:1.4;margin:0 0 10px;text-wrap:balance}h1 span{display:inline-block}
+.en{color:var(--sub);line-height:1.55;margin:0 0 20px}
+.au{font-weight:600;margin:0}.ve{color:var(--sub);margin:0 0 24px}
+.pdf{display:inline-block;background:light-dark(#0020a0,#9db4ff);color:light-dark(#fff,#10131c);font-weight:700;text-decoration:none;padding:10px 24px;border-radius:999px}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+h2{font-size:20px;margin:40px 0 10px;padding-top:28px;border-top:1px solid var(--line)}
+.ab{margin:0}.au span{white-space:nowrap}ol{padding-left:2.2em;margin:0}li{margin-bottom:8px;line-height:1.65;font-size:15px}
+footer{color:var(--sub);font-size:14px;padding-block:24px 40px}
+.note{padding-block:12px;font-size:14px;font-weight:600;color:var(--blue)}
+.ab+.ab{margin-top:10px}.rf{list-style:none;padding:0;margin:0}
+</style>
+</head>
+<body>
+<header><a href="https://osawa-lab.com/">OSAWA lab.</a></header>
+<main>
+<h1><span>遺伝的アルゴリズムを用いた</span> <span>エージェントの</span> <span>価値観最適化手法の構想</span></h1>
+<p class="en" lang="en">Concept of an Agent’s Value Optimization Method Using Genetic Algorithms</p>
+<p class="au"><span>岩崎 真衣</span>, <span>飯田 愛結</span>, <span>大澤 正彦</span></p>
+<p class="ve">HAIシンポジウム2025, P1-39, 2025年2月28日〜3月1日</p>
+<a class="pdf" href="hai2025-p1-39.pdf">論文PDFを開く</a>
+<h2>要旨</h2>
+<p class="ab">大規模言語モデルを用いた対話エージェントは，インターネット上の情報を学習した平均的な応答をするため，個人に適応するためには工夫が必要である．適応をするためには，新たな学習を行うfine-tuningの他に，応答をどのように変化させるかを指示する方法があるが，どのような指示を与えれば望む応答が得られるかはわからない．そこで，本研究では，遺伝的アルゴリズムを用いて指示文を最適化する手法を提案する．</p>
+<h2>参考文献</h2>
+<ol>
+<li>Xu, Y., Zeng, Q., Ding, Y., Lin, J., Huang, S., Jiang, D., Wang, B., Zhou, M. and Chen, W.: Persona-DB: Efficient Large Language Model Personalization for Response Prediction with Collaborative Data Refinement, arXiv preprint arXiv:2402.11060 (2024).</li>
+<li>Bommasani, R. and other, : On the Opportunities and Risks of Foundation Models (2022).</li>
+<li>Brown, T., et al.: Language models are few-shot learners, Advances in neural information processing systems, Vol. 33, pp. 1877–1901 (2020).</li>
+<li>OpenAI, : GPT-4 Technical Report (2023).</li>
+<li>Peters, H. and Matz, S.: Large Language Models Can Infer Psychological Dispositions of Social Media Users (2023).</li>
+<li>Ouyang, L., et al.: Training language models to follow instructions with human feedback (2022).</li>
+<li>Parthasarathy, V. B., Zafar, A., Khan, A. and Shahid, A.: The Ultimate Guide to Fine-Tuning LLMs from Basics to Breakthroughs: An Exhaustive Review of Technologies, Research, Best Practices, Applied Research Challenges and Opportunities, arXiv preprint arXiv:2408.13296 (2024).</li>
+<li>Zheng, Y., Wang, S., Wang, J., Li, Y., Song, L., Lu, J. and Gao, J.: Improving In-Context Learning with Pretraining on Synthetic Data, arXiv preprint arXiv:2301.0023 (2023).</li>
+</ol>
+</main>
+<footer><a href="../">PDFを公開している論文</a><br>© 日本大学 文理学部 情報科学科 大澤研究室</footer>
+</body>
+</html>

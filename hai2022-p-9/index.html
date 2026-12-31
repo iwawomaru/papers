@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>LEHU-ITACO: 非自然言語エージェントが乗り移ることで実現される意図伝達 | 大澤研究室</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="及川 颯斗、内村 方哉、小川 裕太、菊池 華世、福嶋 稜、板谷 琴音、大澤 正彦。HAIシンポジウム2022, P-9, 2022年3月2日〜3日。">
+<link rel="canonical" href="https://papers.osawa-lab.com/hai2022-p-9/">
+<meta name="citation_title" content="LEHU-ITACO: 非自然言語エージェントが乗り移ることで実現される意図伝達">
+<meta name="citation_author" content="及川 颯斗">
+<meta name="citation_author" content="内村 方哉">
+<meta name="citation_author" content="小川 裕太">
+<meta name="citation_author" content="菊池 華世">
+<meta name="citation_author" content="福嶋 稜">
+<meta name="citation_author" content="板谷 琴音">
+<meta name="citation_author" content="大澤 正彦">
+<meta name="citation_publication_date" content="2022">
+<meta name="citation_conference_title" content="HAIシンポジウム2022">
+<meta name="citation_language" content="ja">
+<meta name="citation_abstract_html_url" content="https://papers.osawa-lab.com/hai2022-p-9/">
+<meta name="citation_pdf_url" content="https://papers.osawa-lab.com/hai2022-p-9/hai2022-p-9.pdf">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f5f7,#10131c);--card:light-dark(#fff,#191e2b);--ink:light-dark(#1b2030,#e9ecf4);--sub:light-dark(#545c70,#a9b1c6);--blue:light-dark(#0020a0,#9db4ff);--line:light-dark(#dde2ea,#2c3446)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;overflow-wrap:anywhere}
+a{color:var(--blue)}
+header,main,footer,.note{max-width:820px;margin:auto;padding-inline:20px}
+header{padding-block:22px}header a{font-weight:700;font-size:20px;text-decoration:none}
+main{background:var(--card);border-radius:28px;padding:36px clamp(20px,6vw,56px) 44px}
+h1{font-size:clamp(25px,5.6vw,34px);line-height:1.4;margin:0 0 10px;text-wrap:balance}h1 span{display:inline-block}
+.en{color:var(--sub);line-height:1.55;margin:0 0 20px}
+.au{font-weight:600;margin:0}.ve{color:var(--sub);margin:0 0 24px}
+.pdf{display:inline-block;background:light-dark(#0020a0,#9db4ff);color:light-dark(#fff,#10131c);font-weight:700;text-decoration:none;padding:10px 24px;border-radius:999px}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+h2{font-size:20px;margin:40px 0 10px;padding-top:28px;border-top:1px solid var(--line)}
+.ab{margin:0}.au span{white-space:nowrap}ol{padding-left:2.2em;margin:0}li{margin-bottom:8px;line-height:1.65;font-size:15px}
+footer{color:var(--sub);font-size:14px;padding-block:24px 40px}
+.note{padding-block:12px;font-size:14px;font-weight:600;color:var(--blue)}
+.ab+.ab{margin-top:10px}.rf{list-style:none;padding:0;margin:0}
+</style>
+</head>
+<body>
+<header><a href="https://osawa-lab.com/">OSAWA lab.</a></header>
+<main>
+<h1><span>LEHU-ITACO:</span> <span>非自然言語エージェントが</span> <span>乗り移ることで実現される意図伝達</span></h1>
+<p class="en" lang="en">LEHU-ITACO: Intent communication realized by the migration of non-natural language agents</p>
+<p class="au"><span>及川 颯斗</span>, <span>内村 方哉</span>, <span>小川 裕太</span>, <span>菊池 華世</span>, <span>福嶋 稜</span>, <span>板谷 琴音</span>, <span>大澤 正彦</span></p>
+<p class="ve">HAIシンポジウム2022, P-9, 2022年3月2日〜3日</p>
+<a class="pdf" href="hai2022-p-9.pdf">論文PDFを開く</a>
+<h2>要旨</h2>
+<p class="ab">非自然言語エージェントは，適切に文脈生成が行われるシチュエーションにおいては，人に内部設計を見透かされることが少なく，インタラクション破綻が起こりにくい．一方，デバイス間で乗り移ることができるITACOというエージェントは，乗り移る対象を通じて文脈生成が容易にできる．本研究では，両エージェントを組み合わせて，より多くのシチュエーションで破綻しにくいインタラクションを実現する．本稿では構築したシステムについて説明し，実験結果を報告する．</p>
+<h2>参考文献</h2>
+<ol>
+<li>Takanori Komatsu and Seiji Yamada. Effects of adaptation gap on user’s variation of impressions of artificial agents. Proc. WMSCI, 2010.</li>
+<li>Dennett, D. C. The Intentional Stance, Cambridge, Mass, Bradford Books/MIT Press, 1987.</li>
+<li>清丸寛一, 大澤正彦, 今井倫太,”予測的認知を用いた非自然言語による言語的コミュニケーション”, 第6回汎用人工知能研究会, 2017.</li>
+<li>大澤正彦,”汎用人工知能実現に向けた人とエージェントの相互適応の研究”, 慶應義塾大学博士論文, 2020.</li>
+<li>大澤正彦, 川崎邦将, 八木拓真, 長田茂美, 今井倫太,”汎用人工知能研究のマイルストーンとしての擬人化キャラクター”, 第6回汎用人工知能研究会, 2017.</li>
+<li>小川浩平，小野哲雄,”ITACO: メディア間を移動可能なエージェントによる偏在知の実現”, ヒューマンインターフェース学会, 2006.</li>
+<li>福田聡子, 澤田志織, 川崎邦将, 奧岡耕平, 大澤正彦, 長田茂美, 今井倫太,”適応ギャップ理論を拡張したインタラクションデザインの提案”, HAIシンポジウム, 2019.</li>
+</ol>
+</main>
+<footer><a href="../">PDFを公開している論文</a><br>© 日本大学 文理学部 情報科学科 大澤研究室</footer>
+</body>
+</html>
